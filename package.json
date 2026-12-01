@@ -1,0 +1,27 @@
+{
+  "name": "drauf-signal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal, content-blind WebRTC signaling relay for self-hosted drauf instances",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "lint": "biome ci ."
+  },
+  "dependencies": {
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.6",
+    "@types/node": "24.19.2",
+    "@types/ws": "8.18.1",
+    "typescript": "5.9.3",
+    "vitest": "5.1.0"
+  }
+}
